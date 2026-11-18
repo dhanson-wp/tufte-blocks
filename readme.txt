@@ -53,7 +53,7 @@ Tufte Blocks doesn't collect, store, or send any user data. It sets no cookies a
 == Changelog ==
 
 = 2.0.1 =
-Released 2026-11-17.
+Released 2026-11-18.
 
 **Added**
 
