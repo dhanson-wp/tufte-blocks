@@ -114,7 +114,11 @@ function tufte_blocks_videopress_aspect_ratio( string $block_content ): string {
 			continue;
 		}
 
+		// Wrapping blocks render the same markup again; add the ratio only once.
 		$style = (string) $processor->get_attribute( 'style' );
+		if ( str_contains( $style, 'aspect-ratio' ) ) {
+			continue;
+		}
 		$style = rtrim( trim( $style ), ';' );
 		$ratio = sprintf( 'aspect-ratio: %d / %d', $width, $height );
 		$processor->set_attribute( 'style', '' === $style ? $ratio : $style . '; ' . $ratio );
