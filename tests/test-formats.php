@@ -156,6 +156,9 @@ if ( function_exists( 'tufte_blocks_videopress_aspect_ratio' ) ) {
 		'portrait VideoPress keeps its own style and gains a portrait ratio'
 	);
 
+	$tufte_vp_once = tufte_blocks_videopress_aspect_ratio( $tufte_vp );
+	tufte_assert_same( $tufte_vp_once, tufte_blocks_videopress_aspect_ratio( $tufte_vp_once ), 'a second pass leaves the ratio alone' );
+
 	$tufte_embed = '<figure class="wp-block-embed"><iframe width="640" height="360"></iframe></figure>';
 	tufte_assert_same( $tufte_embed, tufte_blocks_videopress_aspect_ratio( $tufte_embed ), 'other iframes are left alone' );
 } else {
