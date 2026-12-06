@@ -135,6 +135,21 @@
 	max-width: 100%;
 }
 
+/*
+ * VideoPress prints its player as a 640 by 360 iframe, wherever it sits. Fit
+ * the frame to the column; inc/formats.php gives it the video's own ratio,
+ * and 16:9 covers a player that arrives without one.
+ */
+.wp-block-jetpack-videopress .jetpack-videopress-player__wrapper iframe {
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}
+
 /* ==========================================================================
    Chat
    A speaker is a bold name at the start of a paragraph: <strong>Name:</strong>.
