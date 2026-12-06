@@ -3,7 +3,7 @@ Contributors: dhanson
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.2
+Stable tag: 2.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,13 @@ Tufte Blocks is distributed under the terms of the GNU General Public License v2
 Tufte Blocks doesn't collect, store, or send any user data. It sets no cookies and makes no outside requests.
 
 == Changelog ==
+
+= 2.1.3 =
+Released 2026-12-06.
+
+**Fixed**
+
+* Videos from VideoPress fit the page on a phone. The player kept its 640px width and pushed the whole page sideways; now it fills the column and keeps the video's shape, portrait videos included.
 
 = 2.1.2 =
 Released 2026-12-06.
