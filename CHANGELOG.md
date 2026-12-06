@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.2] - 2026-12-06
+
+### Fixed
+
+- Embeds like the Likes widget stay see-through in dark mode. Since 2.1.0 they sat on a white strip, because the browser painted a light backdrop behind any iframe whose color scheme didn't match the page.
+
 ## [2.1.1] - 2026-12-06
 
 ### Fixed
@@ -218,7 +224,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Block patterns for the header, footer, about card, reading list, newsletter call to action, syllabus, testimonial, stats row, and more.
 - Full site editing, so you can change templates and styles in the Site Editor.
 
-[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.1...HEAD
+[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.2...HEAD
+[2.1.2]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.1...v2.1.2
 [2.1.1]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.0.1...v2.1.0
 [2.0.1]: https://github.com/dhanson-wp/tufte-blocks/releases/tag/v2.0.1
