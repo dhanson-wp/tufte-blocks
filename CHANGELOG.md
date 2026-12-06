@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.3] - 2026-12-06
+
+### Fixed
+
+- Videos from VideoPress fit the page on a phone. The player kept its 640px width and pushed the whole page sideways; now it fills the column and keeps the video's shape, portrait videos included.
+
 ## [2.1.2] - 2026-12-06
 
 ### Fixed
@@ -224,7 +230,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Block patterns for the header, footer, about card, reading list, newsletter call to action, syllabus, testimonial, stats row, and more.
 - Full site editing, so you can change templates and styles in the Site Editor.
 
-[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.2...HEAD
+[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.3...HEAD
+[2.1.3]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.2...v2.1.3
 [2.1.2]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.1...v2.1.2
 [2.1.1]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.0...v2.1.1
 [2.1.0]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.0.1...v2.1.0
