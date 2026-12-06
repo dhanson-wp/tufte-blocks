@@ -43,6 +43,19 @@ html .wp-block-wpcomsp-light-dark-toggle {
 	flex-shrink: 0;
 }
 
+/*
+ * Embeds keep their own color scheme. The palettes set `color-scheme` on
+ * <html>, and when an iframe's scheme doesn't match the page that embeds it
+ * (a light Likes widget on the dark page, say), browsers paint an opaque
+ * light backdrop behind it. Back on the normal scheme, embeds stay see-through
+ * as they were before the toggle.
+ *
+ * @since 2.1.2
+ */
+html iframe {
+	color-scheme: normal;
+}
+
 html .wp-block-wpcomsp-light-dark-toggle:hover {
 	color: var(--wp--preset--color--primary);
 }
