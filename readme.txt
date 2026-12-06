@@ -3,7 +3,7 @@ Contributors: dhanson
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,13 @@ Tufte Blocks is distributed under the terms of the GNU General Public License v2
 Tufte Blocks doesn't collect, store, or send any user data. It sets no cookies and makes no outside requests.
 
 == Changelog ==
+
+= 2.1.2 =
+Released 2026-12-06.
+
+**Fixed**
+
+* Embeds like the Likes widget stay see-through in dark mode. Since 2.1.0 they sat on a white strip, because the browser painted a light backdrop behind any iframe whose color scheme didn't match the page.
 
 = 2.1.1 =
 Released 2026-12-06.
