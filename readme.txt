@@ -3,7 +3,7 @@ Contributors: dhanson
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 2.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,18 @@ Tufte Blocks is distributed under the terms of the GNU General Public License v2
 Tufte Blocks doesn't collect, store, or send any user data. It sets no cookies and makes no outside requests.
 
 == Changelog ==
+
+= 2.1.0 =
+Released 2026-12-06.
+
+**Added**
+
+* With the Light Dark Toggle block from Automattic Special Projects, your visitors can switch between the dark palette and the Light style variation. The theme draws the toggle as a sun and moon icon, and the new palette washes down the page when it changes.
+* A visitor's choice follows them from page to page with no flash of the other palette, and the toggle's label names the mode it switches to. With reduced motion turned on, the switch is instant.
+
+**Fixed**
+
+* The Light style variation's gold is a little darker, so links pass AA contrast on the light background.
 
 = 2.0.1 =
 Released 2026-11-18.
