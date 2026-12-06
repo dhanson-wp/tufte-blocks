@@ -139,3 +139,25 @@ if ( defined( 'TUFTE_PROJECTS_VERSION' ) ) {
 
 wp_delete_post( $tufte_status_id, true );
 wp_delete_post( $tufte_standard_id, true );
+
+// VideoPress players take their video's ratio so they can fit the column.
+if ( function_exists( 'tufte_blocks_videopress_aspect_ratio' ) ) {
+	$tufte_vp = '<figure class="wp-block-jetpack-videopress jetpack-videopress-player"><div class="jetpack-videopress-player__wrapper"><iframe src="https://videopress.com/embed/x" width="640" height="360"></iframe></div></figure>';
+	tufte_assert_same(
+		true,
+		str_contains( tufte_blocks_videopress_aspect_ratio( $tufte_vp ), 'style="aspect-ratio: 640 / 360"' ),
+		'VideoPress iframe gets its width and height as an aspect ratio'
+	);
+
+	$tufte_vp_portrait = str_replace( array( 'width="640" height="360"' ), array( 'width="360" height="640" style="border:0;"' ), $tufte_vp );
+	tufte_assert_same(
+		true,
+		str_contains( tufte_blocks_videopress_aspect_ratio( $tufte_vp_portrait ), 'style="border:0; aspect-ratio: 360 / 640"' ),
+		'portrait VideoPress keeps its own style and gains a portrait ratio'
+	);
+
+	$tufte_embed = '<figure class="wp-block-embed"><iframe width="640" height="360"></iframe></figure>';
+	tufte_assert_same( $tufte_embed, tufte_blocks_videopress_aspect_ratio( $tufte_embed ), 'other iframes are left alone' );
+} else {
+	tufte_assert_same( true, false, 'tufte_blocks_videopress_aspect_ratio() exists' );
+}
