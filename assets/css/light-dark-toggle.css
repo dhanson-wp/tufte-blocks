@@ -24,6 +24,25 @@ html .wp-block-wpcomsp-light-dark-toggle {
 	transition: color 0.2s ease;
 }
 
+/*
+ * Keep the toggle on its row. In a wrapping flex row (like the header), the
+ * toggle is last, so it's the first thing to drop to a line of its own when the
+ * row runs out of room. Stop the row wrapping and let the navigation wrap its
+ * own items instead.
+ */
+.is-layout-flex:has(> .wp-block-wpcomsp-light-dark-toggle) {
+	flex-wrap: nowrap;
+}
+
+.is-layout-flex:has(> .wp-block-wpcomsp-light-dark-toggle) > .wp-block-navigation {
+	flex: 0 1 auto;
+	min-width: 0;
+}
+
+.is-layout-flex:has(> .wp-block-wpcomsp-light-dark-toggle) > .wp-block-site-title {
+	flex-shrink: 0;
+}
+
 html .wp-block-wpcomsp-light-dark-toggle:hover {
 	color: var(--wp--preset--color--primary);
 }
