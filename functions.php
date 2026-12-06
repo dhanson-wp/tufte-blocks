@@ -26,6 +26,7 @@ require_once get_template_directory() . '/inc/linkbacks.php';
 require_once get_template_directory() . '/inc/microformats.php';
 require_once get_template_directory() . '/inc/formats.php';
 require_once get_template_directory() . '/inc/performance.php';
+require_once get_template_directory() . '/inc/light-dark-toggle.php';
 
 /**
  * Register custom block styles.
@@ -136,6 +137,7 @@ function tufte_blocks_editor_styles(): void {
 	foreach ( tufte_blocks_stylesheets() as $file ) {
 		$styles[] = 'assets/css/' . $file;
 	}
+	$styles[] = 'assets/css/light-dark-toggle.css';
 	$styles[] = 'assets/css/editor.css';
 
 	add_editor_style( $styles );

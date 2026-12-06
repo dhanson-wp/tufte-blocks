@@ -1,0 +1,124 @@
+/**
+ * Light Dark Toggle (wpcomsp/light-dark-toggle) as a Tufte sun/moon icon.
+ *
+ * The block ships a pill switch; the theme replaces it with a plain icon
+ * button. `html` in the selectors outranks the block's own rules.
+ * The icon shows the current mode: a moon while dark, a sun while light.
+ *
+ * @since 2.1.0
+ */
+
+html .wp-block-wpcomsp-light-dark-toggle {
+	display: inline-grid;
+	place-items: center;
+	flex-shrink: 0;
+	width: 2.25rem;
+	height: 2.25rem;
+	margin-inline-start: auto;
+	padding: 0;
+	color: var(--wp--preset--color--foreground);
+	background: none;
+	border: 0;
+	border-radius: 50%;
+	cursor: pointer;
+	transition: color 0.2s ease;
+}
+
+html .wp-block-wpcomsp-light-dark-toggle:hover {
+	color: var(--wp--preset--color--primary);
+}
+
+html .wp-block-wpcomsp-light-dark-toggle:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primary);
+	outline-offset: 2px;
+}
+
+/* The block's sliding knob. */
+html .wp-block-wpcomsp-light-dark-toggle::before {
+	display: none;
+}
+
+/* In the editor the button has no icon (the theme adds it when it renders), so draw a moon. */
+html .wp-block-wpcomsp-light-dark-toggle:empty::after {
+	content: "";
+	width: 1.25rem;
+	height: 1.25rem;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* The icon. Light (sun) is the shape as drawn; dark morphs it into a moon. */
+.tufte-scheme-icon {
+	display: block;
+	overflow: visible;
+}
+
+.tufte-scheme-icon__core,
+.tufte-scheme-icon__bite,
+.tufte-scheme-icon__rays {
+	transform-box: fill-box;
+	transform-origin: center;
+	transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1), opacity 0.3s ease;
+}
+
+.tufte-scheme-icon__rays {
+	transform-box: view-box;
+}
+
+html:not(.wpcomsp-light-dark-active) .tufte-scheme-icon__core {
+	transform: scale(1.6);
+}
+
+html:not(.wpcomsp-light-dark-active) .tufte-scheme-icon__bite {
+	transform: translate(-8px, 2px);
+}
+
+html:not(.wpcomsp-light-dark-active) .tufte-scheme-icon__rays {
+	opacity: 0;
+	transform: rotate(-45deg) scale(0.6);
+}
+
+/*
+ * The ink wash: the new palette settles down the page from the top, with a
+ * soft edge rather than a hard line. Only the new snapshot moves; the old one
+ * holds still underneath.
+ */
+::view-transition-old(root),
+::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+	-webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 55%);
+	mask-image: linear-gradient(to bottom, #000 45%, transparent 55%);
+	-webkit-mask-size: 100% 300%;
+	mask-size: 100% 300%;
+	-webkit-mask-repeat: no-repeat;
+	mask-repeat: no-repeat;
+	animation: tufte-ink-wash 0.45s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+@keyframes tufte-ink-wash {
+
+	from {
+		-webkit-mask-position: 0 100%;
+		mask-position: 0 100%;
+	}
+
+	to {
+		-webkit-mask-position: 0 0;
+		mask-position: 0 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.tufte-scheme-icon__core,
+	.tufte-scheme-icon__bite,
+	.tufte-scheme-icon__rays,
+	html .wp-block-wpcomsp-light-dark-toggle {
+		transition: none;
+	}
+}
