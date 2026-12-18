@@ -1,5 +1,5 @@
 === Tufte Blocks ===
-Contributors: dhanson
+Contributors: dhansondesigns
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
