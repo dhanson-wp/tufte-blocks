@@ -3,7 +3,7 @@ Contributors: dhansondesigns
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.5
+Stable tag: 2.1.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,17 @@ Tufte Blocks is distributed under the terms of the GNU General Public License v2
 Tufte Blocks doesn't collect, store, or send any user data. It sets no cookies and makes no outside requests.
 
 == Changelog ==
+
+= 2.1.6 =
+Released 2026-12-28.
+
+**Fixed**
+
+* Post titles turn gold on hover when a post list sits inside a page, like a homepage hero. They stayed white before.
+
+**Changed**
+
+* Links in posts, pages, and comments turn the lighter gold on hover instead of white, and the underline still slides in. Both colors come from the theme's link settings now, so you can change them in Styles.
 
 = 2.1.5 =
 Released 2026-12-28.
