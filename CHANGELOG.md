@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.5] - 2026-12-28
+
+### Changed
+
+- Buttons, post cards, project cards, and project feature boxes stay put on hover. Buttons change color and cards get the gold border; the lift and the button shadow are gone.
+
 ## [2.1.4] - 2026-12-06
 
 ### Fixed
@@ -236,7 +242,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Block patterns for the header, footer, about card, reading list, newsletter call to action, syllabus, testimonial, stats row, and more.
 - Full site editing, so you can change templates and styles in the Site Editor.
 
-[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.4...HEAD
+[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.5...HEAD
+[2.1.5]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.4...v2.1.5
 [2.1.4]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.3...v2.1.4
 [2.1.3]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.2...v2.1.3
 [2.1.2]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.1...v2.1.2
