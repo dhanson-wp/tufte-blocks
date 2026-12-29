@@ -61,7 +61,7 @@ Released 2026-12-28.
 
 **Changed**
 
-* Links in posts, pages, and comments turn the lighter gold on hover instead of white, and the underline still slides in. Both colors come from the theme's link settings now, so you can change them in Styles.
+* Links in posts, pages, and comments turn the lighter gold on hover instead of white, and the underline still slides in. That color comes from the theme's link settings now, so you can change it in Styles.
 
 = 2.1.5 =
 Released 2026-12-28.
