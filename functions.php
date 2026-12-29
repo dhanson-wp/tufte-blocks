@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Define theme version for cache busting.
  */
-define( 'TUFTE_BLOCKS_VERSION', '2.1.6' );
+define( 'TUFTE_BLOCKS_VERSION', '2.1.7' );
 
 /**
  * Linkbacks: link webmentions and pingbacks to the post they came from.

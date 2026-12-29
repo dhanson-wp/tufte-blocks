@@ -3,7 +3,7 @@ Contributors: dhansondesigns
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.1.6
+Stable tag: 2.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ Tufte Blocks is distributed under the terms of the GNU General Public License v2
 Tufte Blocks doesn't collect, store, or send any user data. It sets no cookies and makes no outside requests.
 
 == Changelog ==
+
+= 2.1.7 =
+* Fixed: dropdown menus show every item, not just the first four.
 
 = 2.1.6 =
 Released 2026-12-28.
