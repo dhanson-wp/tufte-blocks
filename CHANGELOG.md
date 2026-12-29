@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.6] - 2026-12-28
+
+### Fixed
+
+- Post titles turn gold on hover when a post list sits inside a page, like a homepage hero. They stayed white before.
+
+### Changed
+
+- Links in posts, pages, and comments turn the lighter gold on hover instead of white, and the underline still slides in. Both colors come from the theme's link settings now, so you can change them in Styles.
+
 ## [2.1.5] - 2026-12-28
 
 ### Changed
@@ -242,7 +252,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Block patterns for the header, footer, about card, reading list, newsletter call to action, syllabus, testimonial, stats row, and more.
 - Full site editing, so you can change templates and styles in the Site Editor.
 
-[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.5...HEAD
+[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.6...HEAD
+[2.1.6]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.5...v2.1.6
 [2.1.5]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.4...v2.1.5
 [2.1.4]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.3...v2.1.4
 [2.1.3]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.2...v2.1.3
