@@ -77,7 +77,6 @@
 
 .editor-styles-wrapper .entry-content a:not(.wp-block-button__link):hover,
 .editor-styles-wrapper .wp-block-post-content a:not(.wp-block-button__link):hover {
-	color: var(--wp--preset--color--foreground, #eeeeee);
 	background-size: 100% 1px;
 }
 
