@@ -332,13 +332,11 @@
 .tufte-post-card {
 	position: relative;
 	min-height: 100%;
-	transition: border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
-	            transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	transition: border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .tufte-post-card:hover {
 	border-color: var(--wp--preset--color--primary) !important;
-	transform: translateY(-2px);
 }
 
 /* Stretched link: post title link covers the entire card */
@@ -445,14 +443,12 @@
 	position: relative;
 	overflow: hidden;
 	height: 100%;
-	transition: border-color var(--wp--custom--transition),
-	            transform var(--wp--custom--transition);
+	transition: border-color var(--wp--custom--transition);
 }
 
 .tufte-project-card:hover,
 .tufte-project-card:focus-within {
 	border-color: var(--wp--preset--color--primary) !important;
-	transform: translateY(-2px);
 }
 
 /* Banner: full bleed, fixed aspect, hairline below */
@@ -666,13 +662,11 @@
 }
 
 .tufte-project-feature {
-	transition: border-color var(--wp--custom--transition),
-	            transform var(--wp--custom--transition);
+	transition: border-color var(--wp--custom--transition);
 }
 
 .tufte-project-feature:hover {
 	border-color: var(--wp--preset--color--primary) !important;
-	transform: translateY(-2px);
 }
 
 .tufte-project-feature h3 {

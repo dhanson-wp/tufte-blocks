@@ -29,14 +29,12 @@
 }
 
 /**
- * Hover: lift + shadow
+ * Hover: color change only, no movement
  */
 .wp-block-button__link:hover {
 	background: var(--wp--preset--color--primary-hover);
 	border-color: var(--wp--preset--color--primary-hover);
 	color: var(--wp--preset--color--background);
-	transform: translateY(-1px);
-	box-shadow: 0 4px 12px rgba(201, 169, 89, 0.2);
 }
 
 .wp-block-button__link:focus {
@@ -45,11 +43,6 @@
 	color: var(--wp--preset--color--background);
 	outline: 2px solid var(--wp--preset--color--primary);
 	outline-offset: 2px;
-}
-
-.wp-block-button__link:active {
-	transform: translateY(0);
-	box-shadow: 0 2px 6px rgba(201, 169, 89, 0.15);
 }
 
 /* ==========================================================================
@@ -66,13 +59,11 @@
 }
 
 /**
- * Hover: fill + lift
+ * Hover: fill only, no movement
  */
 .wp-block-button.is-style-outline .wp-block-button__link:hover {
 	background: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--background);
-	transform: translateY(-1px);
-	box-shadow: 0 4px 12px rgba(201, 169, 89, 0.15);
 }
 
 .wp-block-button.is-style-outline .wp-block-button__link:focus {
@@ -80,11 +71,6 @@
 	color: var(--wp--preset--color--background);
 	outline: 2px solid var(--wp--preset--color--primary);
 	outline-offset: 2px;
-}
-
-.wp-block-button.is-style-outline .wp-block-button__link:active {
-	transform: translateY(0);
-	box-shadow: 0 2px 6px rgba(201, 169, 89, 0.1);
 }
 
 /* ==========================================================================
