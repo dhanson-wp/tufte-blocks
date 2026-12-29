@@ -34,7 +34,6 @@
 .entry-content a:not(.wp-block-button__link):not(.wp-block-navigation-item__content):hover,
 .wp-block-post-content a:not(.wp-block-button__link):not(.wp-block-navigation-item__content):hover,
 .comment-content a:not(.wp-block-button__link):hover {
-	color: var(--wp--preset--color--foreground, #eeeeee);
 	background-size: 100% 1px;
 }
 
