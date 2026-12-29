@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.7] - 2026-12-28
+
+### Fixed
+
+- Dropdown menus show every item. The fifth item and anything after it stayed invisible.
+
 ## [2.1.6] - 2026-12-28
 
 ### Fixed
@@ -252,7 +258,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Block patterns for the header, footer, about card, reading list, newsletter call to action, syllabus, testimonial, stats row, and more.
 - Full site editing, so you can change templates and styles in the Site Editor.
 
-[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.6...HEAD
+[Unreleased]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.7...HEAD
+[2.1.7]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.6...v2.1.7
 [2.1.6]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.5...v2.1.6
 [2.1.5]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.4...v2.1.5
 [2.1.4]: https://github.com/dhanson-wp/tufte-blocks/compare/v2.1.3...v2.1.4
