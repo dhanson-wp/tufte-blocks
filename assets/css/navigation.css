@@ -158,6 +158,10 @@
         transition: opacity 0.2s ease, transform 0.2s ease;
     }
     
+    /* Every item ends up visible; the nth-child rules below only stagger the first four */
+    .has-child:hover > .wp-block-navigation__submenu-container > .wp-block-navigation-item,
+    .wp-block-navigation-submenu__toggle[aria-expanded="true"] ~ .wp-block-navigation__submenu-container > .wp-block-navigation-item { opacity: 1; transform: translateY(0); transition-delay: 0.25s; }
+
     .has-child:hover > .wp-block-navigation__submenu-container > .wp-block-navigation-item:nth-child(1),
     .wp-block-navigation-submenu__toggle[aria-expanded="true"] ~ .wp-block-navigation__submenu-container > .wp-block-navigation-item:nth-child(1) { opacity: 1; transform: translateY(0); transition-delay: 0.05s; }
     .has-child:hover > .wp-block-navigation__submenu-container > .wp-block-navigation-item:nth-child(2),
